@@ -1,4 +1,4 @@
-# Regional Sales and Profit Analysis Dashboard (US Market, 2024–2025)
+# Regional Sales and Profit Analysis Dashboard (2024–2025)
 
 A **Microsoft Power BI** dashboard that shows how sales and profit are spread across four regions and over time, and what drives them.
 
@@ -10,7 +10,7 @@ A **Microsoft Power BI** dashboard that shows how sales and profit are spread ac
 
 ## Business Problem
 
-The business needed to see how sales and profit were spread across US regions and over time, and what drives them. Management could not easily compare the East, West, South and North regions, or tell whether higher unit prices and larger order quantities were paying off. This dashboard answers those questions in one place.
+The business needed to see how sales and profit were spread across regions and over time, and what drives them. Management could not easily compare the East, West, South and North regions, or tell whether higher unit prices and larger order quantities were paying off. This dashboard answers those questions in one place.
 
 ## Key Metrics
 
@@ -32,7 +32,7 @@ The business needed to see how sales and profit were spread across US regions an
 
 ## Dashboard Features
 
-- **US map** showing sales by region
+- **Map** showing sales by region
 - **Date filter** by year, month and day
 - **Regional comparison** of unit price and sales
 - **Sales breakdown** by region and by order quantity
